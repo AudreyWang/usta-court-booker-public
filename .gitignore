@@ -1,0 +1,27 @@
+# Credentials - NEVER commit these
+accounts.json
+.webhook_token
+
+# Runtime files
+pending_requests.json
+timing_log.json
+booking_debug.log
+webhook.log
+*.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

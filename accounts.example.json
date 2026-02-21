@@ -1,0 +1,14 @@
+{
+  "accounts": {
+    "YourName": {
+      "username": "your-email@example.com",
+      "password": "your-password",
+      "member_id": "1234567",
+      "org_member_id": "7654321",
+      "org_member_family_id": "123456",
+      "first_name": "Your",
+      "last_name": "Name"
+    }
+  },
+  "default": "YourName"
+}
